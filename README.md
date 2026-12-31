@@ -1,6 +1,6 @@
 # Brawl3DS
 
-An unofficial port of *Super Smash Bros. Brawl* to the New Nintendo 3DS.
+An unofficial port of *Super Smash Bros. Brawl* to the Nintendo 3DS.
 
 All characters, stages and main game modes are included, along with all of The Subspace Emissary. Masterpieces and Wi-Fi play are not available.
 
