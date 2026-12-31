@@ -24,8 +24,8 @@ All characters, stages and main game modes are included, along with all of The S
 |:---:|:---:|
 | ![Main menu](screenshots/main-menu.png) | ![Four fighters on Final Destination](screenshots/final-destination.png) |
 | Main menu | Final Destination |
-| ![Pikachu on Delfino Plaza](screenshots/delfino-plaza.png) | ![Ganondorf, Mr. Game & Watch and Marth on Pokémon Stadium 2](screenshots/pokemon-stadium-2.png) |
-| Delfino Plaza | Pokémon Stadium 2 |
+| ![Pikachu on Delfino Plaza](screenshots/delfino-plaza.png) | ![Sonic, Toon Link and Wolf on Big Blue](screenshots/big-blue.png) |
+| Delfino Plaza | Big Blue |
 | ![Mario against Kirby in The Subspace Emissary](screenshots/subspace-emissary.png) | ![Zero Suit Samus on the Bridge of Eldin](screenshots/bridge-of-eldin.png) |
 | The Subspace Emissary | Bridge of Eldin |
 
