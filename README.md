@@ -26,8 +26,8 @@ All characters, stages and main game modes are included, along with all of The S
 | Main menu | Final Destination |
 | ![Pikachu on Delfino Plaza](screenshots/delfino-plaza.png) | ![Sonic, Toon Link and Wolf on Big Blue](screenshots/big-blue.png) |
 | Delfino Plaza | Big Blue |
-| ![Mario against Kirby in The Subspace Emissary](screenshots/subspace-emissary.png) | ![Zero Suit Samus on the Bridge of Eldin](screenshots/bridge-of-eldin.png) |
-| The Subspace Emissary | Bridge of Eldin |
+| ![Mario against Kirby in The Subspace Emissary](screenshots/subspace-emissary.png) | ![Pit and Olimar on Pokémon Stadium](screenshots/pokemon-stadium.png) |
+| The Subspace Emissary | Pokémon Stadium (Melee) |
 
 *Top screen at its native resolution (400 x 240), captured in the Azahar emulator.*
 
