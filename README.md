@@ -24,8 +24,8 @@ All characters, stages and main game modes are included, along with all of The S
 |:---:|:---:|
 | ![Main menu](screenshots/main-menu.png) | ![Four fighters on Final Destination](screenshots/final-destination.png) |
 | Main menu | Final Destination |
-| ![Pikachu on Delfino Plaza](screenshots/delfino-plaza.png) | ![Sonic, Toon Link and Wolf on Big Blue](screenshots/big-blue.png) |
-| Delfino Plaza | Big Blue |
+| ![Pikachu on Delfino Plaza](screenshots/delfino-plaza.png) | ![Jigglypuff, R.O.B. and Toon Link on Pirate Ship](screenshots/pirate-ship.png) |
+| Delfino Plaza | Pirate Ship |
 | ![Mario against Kirby in The Subspace Emissary](screenshots/subspace-emissary.png) | ![Pit and Olimar on Pokémon Stadium](screenshots/pokemon-stadium.png) |
 | The Subspace Emissary | Pokémon Stadium (Melee) |
 
